@@ -1,0 +1,11 @@
+fastapi==0.115.0#Web framework for building APIs
+uvicorn[standard]==0.30.6#ASGI server for FastAPI
+streamlit==1.37.1#Web app framework
+python-dotenv==1.0.1#Environment variable management
+chromadb==0.5.5
+pypdf==4.3.1#PDF text extraction
+beautifulsoup4==4.12.3#Removing HTML artifacts/cleaning extracted text
+langdetect==1.0.9#Language detection
+pydantic==2.8.2#Data validation and settings management
+requests==2.32.3#HTTP requests
+

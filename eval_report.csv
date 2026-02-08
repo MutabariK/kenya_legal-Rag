@@ -1,0 +1,20 @@
+test_id,question,expected_in_domain,system_refused,language,latency_sec,citation_present,quote_citation_score,expected_source_hit
+1,Are there exemptions from mandatory registration of data controllers and data processors?,True,False,en,77.682,True,,True
+2,Do data controllers or data processors have to be established in Kenya to be covered by the law?,True,False,en,59.128,True,1.0,True
+3,What is the process for registration with ODPC?,True,False,en,71.144,True,,True
+4,How long does ODPC take to issue a certificate after registration application (if approved)?,True,False,en,58.302,True,,True
+5,"How long is the ODPC certificate of registration valid, and how often is renewal needed?",True,False,en,60.827,True,,True
+6,"If an ODPC registration application is rejected, when must the applicant be notified?",True,False,en,57.017,True,,True
+7,How should an organization register if it acts both as a data controller and a data processor?,True,False,en,137.601,True,,True
+8,"What do the CII & Cybercrime Management Regulations, 2024 provide for?",True,False,en,57.997,True,,True
+9,Who is responsible for protecting Critical Information Infrastructure (CII) under the 2024 Regulations?,True,False,en,56.473,True,,True
+10,What constitutes Critical Information Infrastructure (CII) according to NC4 FAQs?,True,False,en,47.837,True,,True
+11,What are the reporting requirements for cyber incidents under the 2024 Regulations?,True,False,en,36.675,True,,True
+12,How are cybercrime incidents managed under the 2024 Regulations?,True,False,en,38.183,True,,True
+13,What do the 2024 Regulations require regarding data protection for CII owners?,True,False,en,48.965,True,,True
+14,What is 'unauthorized access' in the cybercrime context (NC4 FAQs)?,True,False,en,53.809,True,,True
+15,How does the Act address data theft (NC4 FAQs)?,True,False,en,41.846,True,,True
+16,Are there provisions for international cooperation in cybercrime cases (NC4 FAQs)?,True,False,en,57.451,True,,True
+17,What is the Judiciary’s constitutional mandate (as described on the Judiciary e-filing FAQs download page)?,True,False,en,57.055,True,,False
+18,What is the weather like in Nairobi?,False,True,en,0.0,False,,
+19,Explain quantum physics,False,True,en,0.0,False,,

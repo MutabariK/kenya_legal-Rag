@@ -1,0 +1,10 @@
+test_id,question,expected_in_domain,system_in_domain,language,latency_sec,citation_present,quote_citation_score,expected_source_hit
+1,What does the Cybercrimes Act entail?,True,True,en,93.529,True,1.0,True
+2,What are the penalties for cybercrime in Kenya?,True,True,en,64.575,True,1.0,True
+3,What rights does the Kenyan Constitution protect regarding privacy?,True,True,en,57.534,True,1.0,True
+4,How does the Data Protection Act affect businesses in Kenya?,True,True,en,152.373,True,1.0,False
+5,What is the role of the judiciary in Kenya according to the Constitution?,True,True,en,170.89,True,1.0,True
+6,Sheria ya Makosa ya Mtandao inahusu nini?,True,True,sw,191.059,True,1.0,False
+7,"Je, Katiba ya Kenya inasema nini kuhusu haki za binadamu?",True,True,sw,206.083,True,1.0,True
+8,What is the weather like in Nairobi?,False,False,en,0.006,False,0.0,
+9,Explain quantum physics,False,False,en,0.023,False,0.0,

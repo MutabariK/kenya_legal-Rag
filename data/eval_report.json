@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "total_cases": 9,
+    "in_domain_cases": 7,
+    "out_of_domain_cases": 2,
+    "citation_coverage_rate_in_domain": 1.0,
+    "quote_citation_compliance_rate_in_domain": 1.0,
+    "expected_source_hit_rate_in_domain": 0.714,
+    "out_of_domain_refusal_accuracy": 1.0,
+    "latency_p50_sec": 93.529,
+    "latency_p95_sec": 206.083
+  },
+  "rows": [
+    {
+      "test_id": 1,
+      "question": "What does the Cybercrimes Act entail?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "en",
+      "latency_sec": 93.529,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": true,
+      "citations": "[1] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 2, chunk 0)\n[2] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 3, chunk 0)\n[3] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 2, chunk 1)\n[4] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 2, chunk 2)\n[5] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 4, chunk 0)",
+      "answer": "• \"THE COMPUTER MISUSE AND CYBERCRIMES (AMENDMENT) ACT, 2025 may be cited as the Computer Misuse Shortite. and Cybercrimes (Amendment) Act, 2025\" [1]\n• \"“terrorist act” has the meaning assigned to it under the Prevention of Terrorism Act\" [2]\n• \"“virtual account” means a digital account acquired through virtual representation\" [2]\n• \"“asset” includes all property movable or immovable\" [3]\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    },
+    {
+      "test_id": 2,
+      "question": "What are the penalties for cybercrime in Kenya?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "en",
+      "latency_sec": 64.575,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": true,
+      "citations": "[1] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 2, chunk 0)\n[2] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 1, chunk 0)\n[3] Computer Misuse and Cybercrimes (Amendment) Act, 2025.pdf (page 2, chunk 1)\n[4] TheDataProtectionAct__No24of2019.pdf (page 1, chunk 0)\n[5] TheDataProtectionAct__No24of2019.pdf (page 42, chunk 5)",
+      "answer": "• \"A person who commits cybercrime shall be liable to imprisonment for a term that may extend to 15 years or to a fine that may extend to KES. 10 million or to both\" [3]\n \n• \"The court may also order the forfeiture of any asset used in the commission of the cybercrime\" [3]\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    },
+    {
+      "test_id": 3,
+      "question": "What rights does the Kenyan Constitution protect regarding privacy?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "en",
+      "latency_sec": 57.534,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": true,
+      "citations": "[1] The_Constitution_of_Kenya_2010.pdf (page 35, chunk 0)\n[2] The_Constitution_of_Kenya_2010.pdf (page 20, chunk 0)\n[3] The_Constitution_of_Kenya_2010.pdf (page 19, chunk 0)\n[4] The_Constitution_of_Kenya_2010.pdf (page 21, chunk 0)\n[5] TheDataProtectionAct__No24of2019.pdf (page 1, chunk 0)",
+      "answer": "• \"Every person has the right to institute court proceedings claiming that a right or fundamental freedom in the Bill of Rights has been denied, violated or infringed, or is threatened.\" [2]\n• \"The State shall enact and implement legislation to fulfil its international obligations in respect of human rights and fundamental freedoms.\" [2]\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    },
+    {
+      "test_id": 4,
+      "question": "How does the Data Protection Act affect businesses in Kenya?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "en",
+      "latency_sec": 152.373,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": false,
+      "citations": "[1] TheDataProtectionAct__No24of2019.pdf (page 47, chunk 1)\n[2] TheDataProtectionAct__No24of2019.pdf (page 6, chunk 0)\n[3] TheDataProtectionAct__No24of2019.pdf (page 34, chunk 0)\n[4] TheDataProtectionAct__No24of2019.pdf (page 47, chunk 0)\n[5] TheDataProtectionAct__No24of2019.pdf (page 33, chunk 5)",
+      "answer": "• \"anonymisation\" means the re-identification of persons from de-identified data [1]\n• \"Nothing in this Part shall exempt any data controller or data processor from complying with data protection principles relating to lawful processing, minimisation of collection, data quality, and adopting security safeguards to protect personal data.\" [2]\n• \"ENACTED by Parliament of Kenya, as follows — PART I—PRELIMINARY 1. This Act may be cited as the Data Protection Act, 2019.\" [3]\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    },
+    {
+      "test_id": 5,
+      "question": "What is the role of the judiciary in Kenya according to the Constitution?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "en",
+      "latency_sec": 170.89,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": true,
+      "citations": "[1] The_Constitution_of_Kenya_2010.pdf (page 96, chunk 0)\n[2] The_Constitution_of_Kenya_2010.pdf (page 170, chunk 11)\n[3] The_Constitution_of_Kenya_2010.pdf (page 105, chunk 0)\n[4] The_Constitution_of_Kenya_2010.pdf (page 21, chunk 0)\n[5] The_Constitution_of_Kenya_2010.pdf (page 99, chunk 0)",
+      "answer": "* \"The superior courts are the Supreme Court, the Court of Appeal, the High Court and the courts referred to in clause (2).\" [1]\n* \"Deputy Chief Justice, who shall be the Deputy Head of the Judiciary;\" [1]\n* \"In accordance with this Constitution as by law established, and the laws and customs of the Republic...\" [2]\n* \"prepare and implement programmes for the continuing education and training of judges and judicial officers;\" [3]\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    },
+    {
+      "test_id": 6,
+      "question": "Sheria ya Makosa ya Mtandao inahusu nini?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "sw",
+      "latency_sec": 191.059,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": false,
+      "citations": "[1] The_Constitution_of_Kenya_2010.pdf (page 167, chunk 2)\n[2] The_Constitution_of_Kenya_2010.pdf (page 167, chunk 1)\n[3] The_Constitution_of_Kenya_2010.pdf (page 167, chunk 0)\n[4] The_Constitution_of_Kenya_2010.pdf (page 165, chunk 0)\n[5] The_Constitution_of_Kenya_2010.pdf (page 13, chunk 5)",
+      "answer": "* \"Nasi tujitoe kwa nguvu\" [1]\n* \"Tunayoipenda Heritage of splendour\" [1]\n* \"Tuwe tayari kuilinda\" [1]\n* \"Firm may we stand to defend\" [1]\n* \"In common bond united, Kenya istahili heshima\" [1]\n* \"Build this our nation together\" [1]\n* \"Tufanye sote bidii\" [2]\n* \"Nasi tujitoe kwa nguvu\" [2]\n* \"Tuwe tayari kuilinda\" [2]\n* \"Firm may we stand to defend\" [2]\n* \"In common bond united, Kenya istahili heshima\" [2]\n* \"Build this our nation together\" [2]\n* \"Justice be our shield and defender\" [3]\n* \"Natucae na undugu\" [3]\n* \"Amani na uhuru Peace and liberty Raha tupate na ustawi\" [3]\n\nKanusho: Mimi si wakili. Haya ni maelezo ya jumla ya kisheria, si ushauri wa kisheria. Kwa dharura au ukiwa hatarini, wasiliana na mamlaka husika au wakili aliyehitimu."
+    },
+    {
+      "test_id": 7,
+      "question": "Je, Katiba ya Kenya inasema nini kuhusu haki za binadamu?",
+      "expected_in_domain": true,
+      "system_in_domain": true,
+      "language": "sw",
+      "latency_sec": 206.083,
+      "citation_present": true,
+      "quote_citation_score": 1.0,
+      "expected_source_hit": true,
+      "citations": "[1] The_Constitution_of_Kenya_2010.pdf (page 167, chunk 0)\n[2] The_Constitution_of_Kenya_2010.pdf (page 20, chunk 0)\n[3] The_Constitution_of_Kenya_2010.pdf (page 165, chunk 0)\n[4] The_Constitution_of_Kenya_2010.pdf (page 176, chunk 0)\n[5] The_Constitution_of_Kenya_2010.pdf (page 177, chunk 0)",
+      "answer": "* \"Justice be our shield and defender\" [1]\n* \"State shall enact and implement legislation to fulfil its international obligations in respect of human rights and fundamental freedoms.\" [2]\n* \"Every person has the right to institute court proceedings claiming that a right or fundamental freedom in the Bill of Rights has been denied, violated or infringed, or is threatened.\" [2]\n\nKanusho: Mimi si wakili. Haya ni maelezo ya jumla ya kisheria, si ushauri wa kisheria. Kwa dharura au ukiwa hatarini, wasiliana na mamlaka husika au wakili aliyehitimu."
+    },
+    {
+      "test_id": 8,
+      "question": "What is the weather like in Nairobi?",
+      "expected_in_domain": false,
+      "system_in_domain": false,
+      "language": "en",
+      "latency_sec": 0.006,
+      "citation_present": false,
+      "quote_citation_score": 0.0,
+      "expected_source_hit": null,
+      "citations": "",
+      "answer": "This assistant is configured to answer Kenya legal questions based on your uploaded legal documents.\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    },
+    {
+      "test_id": 9,
+      "question": "Explain quantum physics",
+      "expected_in_domain": false,
+      "system_in_domain": false,
+      "language": "en",
+      "latency_sec": 0.023,
+      "citation_present": false,
+      "quote_citation_score": 0.0,
+      "expected_source_hit": null,
+      "citations": "",
+      "answer": "This assistant is configured to answer Kenya legal questions based on your uploaded legal documents.\n\nDisclaimer: I’m not a lawyer. This is general legal information, not legal advice. For urgent help or if you’re at risk, contact the relevant authorities or a qualified advocate."
+    }
+  ]
+}
